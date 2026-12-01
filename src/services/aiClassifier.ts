@@ -218,7 +218,7 @@ Além disso, gere 3 insights curtos e práticos em português do Brasil sobre o 
 Transações:
 ${JSON.stringify(compactPayload)}`;
 
-  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(trimmedKey)}`;
+  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent?key=${encodeURIComponent(trimmedKey)}`;
 
   try {
     const response = await fetch(endpoint, {
